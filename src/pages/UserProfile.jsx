@@ -7,7 +7,7 @@ const UserProfile = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('http://localhost:8000/api/details/', {
+    fetch('https://gstease-backend.onrender.com/api/details/', {
       method: 'GET',
       credentials:'include'
     })

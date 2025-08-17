@@ -9,7 +9,7 @@ const Notifications = () => {
   useEffect(() => {
     const fetchActivities = async () => {
       try {
-        const res = await fetch('http://localhost:8000/api/recent/', {
+        const res = await fetch('https://gstease-backend.onrender.com/api/recent/', {
           method: 'GET',
           credentials: 'include', // Important for session authentication
         });

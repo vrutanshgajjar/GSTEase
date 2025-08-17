@@ -59,7 +59,7 @@ const InvoiceForm = () => {
     e.preventDefault();
 
     try {
-      const response = await fetch('http://localhost:8000/api/create-invoice/', {
+      const response = await fetch('https://gstease-backend.onrender.com/api/create-invoice/', {
         method: 'POST',
         credentials:'include',
         headers: {

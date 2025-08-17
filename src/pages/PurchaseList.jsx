@@ -11,7 +11,7 @@ const PurchaseList = () => {
   useEffect(() => {
     const fetchPurchases = async () => {
       try {
-        const res = await fetch('http://localhost:8000/api/purchase-list/', {
+        const res = await fetch('https://gstease-backend.onrender.com/api/purchase-list/', {
           method: 'GET',
           credentials: 'include',
         });

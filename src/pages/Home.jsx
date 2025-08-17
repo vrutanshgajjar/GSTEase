@@ -13,7 +13,7 @@ const HomePage = () => {
   ]);
 
   useEffect(() => {
-    fetch("http://localhost:8000/api/home-stats/")
+    fetch("https://gstease-backend.onrender.com/api/home-stats/")
       .then(res => res.json())
       .then(data => {
         if (data.status === "success") {

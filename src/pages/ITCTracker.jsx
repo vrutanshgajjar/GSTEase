@@ -18,7 +18,7 @@ const ITCTracker = () => {
       const year = now.getFullYear();
 
       try {
-        const res = await fetch('http://localhost:8000/api/itc-tracker/', {
+        const res = await fetch('https://gstease-backend.onrender.com/api/itc-tracker/', {
           method: 'POST',
           credentials: 'include',
           headers: {
@@ -43,7 +43,7 @@ const ITCTracker = () => {
 
   const handleStatusChange = async (invoice, date, action) => {
     try {
-      const res = await fetch('http://localhost:8000/api/update-itc-status/', {
+      const res = await fetch('https://gstease-backend.onrender.com/api/update-itc-status/', {
         method: 'POST',
         credentials: 'include',
         headers: {

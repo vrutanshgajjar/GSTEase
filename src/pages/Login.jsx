@@ -16,7 +16,7 @@ const handleSubmit = async (e) => {
   setError('');
 
   try {
-    const response = await fetch('http://localhost:8000/api/login/', {
+    const response = await fetch('https://gstease-backend.onrender.com/api/login/', {
   method: 'POST',
   credentials: 'include', 
   headers: {

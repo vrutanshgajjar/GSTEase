@@ -26,7 +26,7 @@ const MonthlySummary = () => {
 
   const fetchMonthlySummary = async (month, year) => {
     try {
-      const res = await fetch('http://localhost:8000/api/monthly/', {
+      const res = await fetch('https://gstease-backend.onrender.com/api/monthly/', {
         method: 'POST',
         credentials: 'include',
         headers: {

@@ -30,7 +30,7 @@ const Signup = () => {
     setError('');
 
     try {
-      const response = await fetch('http://localhost:8000/api/signup/', {
+      const response = await fetch('https://gstease-backend.onrender.com/api/signup/', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

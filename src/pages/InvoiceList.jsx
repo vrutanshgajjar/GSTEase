@@ -14,7 +14,7 @@ const InvoiceList = () => {
   useEffect(() => {
     const fetchInvoices = async () => {
       try {
-        const res = await fetch('http://localhost:8000/api/invoice-list/', {
+        const res = await fetch('https://gstease-backend.onrender.com/api/invoice-list/', {
           method: 'GET',
           credentials: 'include',
         });
@@ -35,7 +35,7 @@ const InvoiceList = () => {
 
   const updateItcStatus = async (invoiceNo, date, action) => {
     try {
-      const res = await fetch('http://localhost:8000/api/status-update/', {
+      const res = await fetch('https://gstease-backend.onrender.com/api/status-update/', {
         method: 'POST',
         credentials: 'include',
         headers: {

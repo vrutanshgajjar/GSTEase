@@ -13,7 +13,7 @@ const Dashboard = () => {
  useEffect(() => {
   const fetchDashboardStats = async () => {
     try {
-      const res = await fetch('http://localhost:8000/api/stats/', {
+      const res = await fetch('https://gstease-backend.onrender.com/api/stats/', {
         method: 'GET',
         credentials: 'include',
         headers: {

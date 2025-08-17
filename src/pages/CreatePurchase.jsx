@@ -62,7 +62,7 @@ const CreatePurchase = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await fetch('http://localhost:8000/api/purchase-create/', {
+      const response = await fetch('https://gstease-backend.onrender.com/api/purchase-create/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',

@@ -24,7 +24,7 @@ const ExportCenter = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:8000/api/export/', {
+      const response = await fetch('https://gstease-backend.onrender.com/api/export/', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
